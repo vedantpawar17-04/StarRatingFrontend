@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --page-bg: #f5f3ee;
+  --surface: #fffdf9;
+  --surface-muted: #f1ece4;
+  --brand: #6f8f7b;
+  --brand-strong: #587161;
+  --accent: #d8c7b3;
+  --text-main: #2f3a34;
+  --text-soft: #6f776f;
+  --border-soft: #ddd4c8;
+  --shadow-tint: rgba(111, 143, 123, 0.16);
+  --danger: #bb6b6b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(216, 199, 179, 0.35), transparent 30%),
+    linear-gradient(180deg, #f8f5f0 0%, #f3efe8 100%);
+  color: var(--text-main);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input {
+  font: inherit;
+}
